@@ -1,0 +1,1 @@
+- mise-en-place global configuration is currently under `~/.config/mise/config.toml`, I need to move it to this repo and ensure the link persist during installation of this profile on a new machine. This includes not discarding pre-existing mise configurations on the machine (if any) 
