@@ -64,3 +64,7 @@ fi
 if [ ! -d /opt/homebrew/Caskroom/orbstack ]; then
     brew install --cask orbstack
 fi
+
+if [ ! -d /opt/homebrew/Caskroom/dockdoor ]; then
+    brew install --cask dockdoor
+fi
